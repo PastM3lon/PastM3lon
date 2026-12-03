@@ -56,13 +56,6 @@ I'm building toward a **Cloud / DevOps engineering** career. My networking found
 | **Orchestration** | Kubernetes fundamentals | 🗓️ Planned |
 | **Observability** | Logging, monitoring and alerting basics | 🗓️ Planned |
 
-**Next builds**
-
-- [ ] Containerize one of my projects with Docker
-- [ ] Add a GitHub Actions CI pipeline to a repo
-- [ ] Deploy a project to a cloud provider's free tier
-- [ ] Describe that infrastructure as code with Terraform
-
 ---
 
 ## 🛰️ Tech Stack
