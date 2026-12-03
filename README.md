@@ -135,11 +135,6 @@ I'm building toward a **Cloud / DevOps engineering** career. My networking found
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=PastM3lon&hide_border=true&background=05070F&ring=FFD36B&fire=FF8A3D&currStreakNum=FFFFFF&currStreakLabel=FFD36B&sideNums=E6EDF3&sideLabels=9AA7C7&dates=9AA7C7" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=PastM3lon&hide_border=true&include_all_commits=true&count_private=false&bg_color=05070F&title_color=FFD36B&text_color=E6EDF3&icon_color=FF8A3D" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PastM3lon&hide_border=true&include_all_commits=true&count_private=false&layout=compact&bg_color=05070F&title_color=FFD36B&text_color=E6EDF3"/>
 </p>
 
 <p align="center">
