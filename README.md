@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/orbits.svg" alt="Omar El Shoura: languages orbit as planets, projects as moons" width="100%"/>
+  <img src="./orbits.svg" alt="Omar El Shoura: languages orbit as planets, projects as moons" width="100%"/>
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/telemetry.svg" alt="Cairo University CS student heading to Cloud and DevOps, CCNA credential" width="100%"/>
+  <img src="./telemetry.svg" alt="Cairo University CS student heading to Cloud and DevOps, CCNA credential" width="100%"/>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 I'm building toward a **Cloud / DevOps engineering** career. Networking fundamentals (CCNA) and daily Linux + Git come first, then containers, pipelines, cloud platforms and infrastructure as code.
 
 <p align="center">
-  <img src="assets/trajectory.svg" alt="Roadmap: Networking, Linux and Git, Docker, CI/CD, Cloud, IaC and Kubernetes" width="100%"/>
+  <img src="./trajectory.svg" alt="Roadmap: Networking, Linux and Git, Docker, CI/CD, Cloud, IaC and Kubernetes" width="100%"/>
 </p>
 
 ---
@@ -85,10 +85,10 @@ I'm building toward a **Cloud / DevOps engineering** career. Networking fundamen
 ## 🪐 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/PastM3lon/TastyBite"><img src="assets/card-tastybite.svg" alt="TastyBite" width="49%"/></a>
-  <a href="https://github.com/PastM3lon/BoardGames"><img src="assets/card-boardgames.svg" alt="BoardGames" width="49%"/></a>
-  <a href="https://github.com/PastM3lon/Java-Applications"><img src="assets/card-java-apps.svg" alt="Java-Applications" width="49%"/></a>
-  <a href="https://github.com/PastM3lon/Audio-Player"><img src="assets/card-audio-player.svg" alt="Audio-Player" width="49%"/></a>
+  <a href="https://github.com/PastM3lon/TastyBite"><img src="./card-tastybite.svg" alt="TastyBite" width="49%"/></a>
+  <a href="https://github.com/PastM3lon/BoardGames"><img src="./card-boardgames.svg" alt="BoardGames" width="49%"/></a>
+  <a href="https://github.com/PastM3lon/Java-Applications"><img src="./card-java-apps.svg" alt="Java-Applications" width="49%"/></a>
+  <a href="https://github.com/PastM3lon/Audio-Player"><img src="./card-audio-player.svg" alt="Audio-Player" width="49%"/></a>
 </p>
 
 <details>
@@ -161,5 +161,5 @@ I'm building toward a **Cloud / DevOps engineering** career. Networking fundamen
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="" width="100%"/>
+  <img src="./footer.svg" alt="" width="100%"/>
 </p>
